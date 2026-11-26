@@ -1,0 +1,17 @@
+Data License
+
+Copyright (c) 2026 Bo Zou
+
+The experimental results (exp1_zero_divergence/output/, exp2_three_way/results/),
+figures (exp2_three_way/figures/), and Group B clips
+(exp2_three_way/videos_normalized/scene*__B_Code.mp4) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Excluded from this license:
+- Group A clips (exp2_three_way/videos_normalized/scene*__A_AE.mp4): third-party
+  human-made works, included with the rights holder's permission for research
+  reproduction only.
+- Group C clips (exp2_three_way/videos_normalized/scene*__C_Diff.mp4): generated
+  with a commercial video service (Jimeng 2.0); provided for research
+  reproduction only, subject to that service's terms.

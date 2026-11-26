@@ -1,0 +1,18 @@
+Visual Specification (Natural-Language Scene Spec for Experiment 1)
+===================================================================
+
+Canvas & Timing:
+- Resolution: 720 x 720 pixels, RGB (8-bit per channel)
+- Frame rate: 25 fps, total 75 frames (3.00 seconds, frame index k = 0..74)
+- Background: solid dark slate RGB(16, 22, 34)
+
+Visual Elements:
+1. Subtle Cartesian grid centered at (360, 360) with spacing 60 px, line width 1 px, color RGB(34, 46, 68).
+2. Central reference circle at (360, 360), radius 210 px, outline width 2 px, color RGB(64, 92, 132).
+3. Parametric Lissajous trajectory (a=3, b=2, phase_delta = pi/2, radius R = 210 px):
+   x(theta) = 360 + 210 * sin(3 * theta + pi/2)
+   y(theta) = 360 + 210 * sin(2 * theta)
+   For frame k, theta progresses linearly from 0 to 2*pi * (k / 75) in 300 uniform samples along the drawn trail.
+   - Trail polyline: width 4 px, color RGB(56, 212, 198).
+   - Moving tracer dot at the current endpoint (x(theta_k), y(theta_k)): filled circle radius 10 px, color RGB(255, 196, 64), outline RGB(255, 255, 255) width 2 px.
+   - Guide crosshairs from (360, 360) to the moving dot's x and y projections on the axes: line width 2 px, color RGB(240, 96, 122).

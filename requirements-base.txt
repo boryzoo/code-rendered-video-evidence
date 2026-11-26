@@ -1,0 +1,6 @@
+# Environment 1 (Python 3.13.5): Experiment 1; Experiment 2 rendering, normalization, white-box metrics, plotting
+# System: ffmpeg 8.1.1 with libx264 r3222
+pillow==12.1.1
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9

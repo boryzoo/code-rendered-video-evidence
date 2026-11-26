@@ -1,0 +1,43 @@
+{
+  "n_frames": 75,
+  "resolution": "720x720",
+  "fps": 25,
+  "source_code_similarity_ratio": 0.094,
+  "source_code_line_jaccard": 0.0556,
+  "raw_rgb_sha256_exact_matches": "75/75",
+  "max_frame_l1_error": 0.0,
+  "max_frame_l2_error": 0.0,
+  "mp4_container_sha256_human": "92a3e0078c628846cb93e71f9c1e7d83a282801f25fa04d712385f07fbb33fb9",
+  "mp4_container_sha256_llm": "92a3e0078c628846cb93e71f9c1e7d83a282801f25fa04d712385f07fbb33fb9",
+  "mp4_container_bit_identical": true,
+  "decoded_mp4_frame_matches": "75/75",
+  "total_variation_distance": 0.0,
+  "js_divergence": 0.0,
+  "bayes_optimal_accuracy_upper_bound": 0.5,
+  "sample_frame_hashes": [
+    {
+      "frame": 0,
+      "human_sha256": "7c8e25c16fd26e91b22fe3686550322d890784483bb9f1d00aff279d7cde1159",
+      "llm_sha256": "7c8e25c16fd26e91b22fe3686550322d890784483bb9f1d00aff279d7cde1159",
+      "exact_match": true
+    },
+    {
+      "frame": 24,
+      "human_sha256": "051e9bd8c4d8df62b4ad949ce254ef9000aebc3e6f66d63d0063f89ec3503518",
+      "llm_sha256": "051e9bd8c4d8df62b4ad949ce254ef9000aebc3e6f66d63d0063f89ec3503518",
+      "exact_match": true
+    },
+    {
+      "frame": 49,
+      "human_sha256": "5d79fea0237e53f64e547e8dc95e754d418e6ea7d6b3705ce21098c76ef78892",
+      "llm_sha256": "5d79fea0237e53f64e547e8dc95e754d418e6ea7d6b3705ce21098c76ef78892",
+      "exact_match": true
+    },
+    {
+      "frame": 74,
+      "human_sha256": "f9952667bd9ac9f0645e66e1699a05ebbc652a8acf6a43c0e61248de7af4d500",
+      "llm_sha256": "f9952667bd9ac9f0645e66e1699a05ebbc652a8acf6a43c0e61248de7af4d500",
+      "exact_match": true
+    }
+  ]
+}
